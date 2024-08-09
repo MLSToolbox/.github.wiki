@@ -26,8 +26,9 @@ graph LR;
     mls_toolbox_server --o code_gen
     code_gen --o mls_toolbox_server 
     subgraph code_gen [Code generation]
-    mls_lib[MLS Library]
-    mls_code_gen_config[MLS CG Configuration]
+        direction TB
+        mls_lib[MLS Library]
+        mls_code_gen_config[MLS CG Configuration]
     end
 ```
 
