@@ -38,7 +38,7 @@ To deploy all the services, each one of the repositories already includes script
 ### Creating a docker network
 
 The different components are programmed without exposing any way to communicate with them from outside except for the server and the client. For this reason, a [`docker network`](https://docs.docker.com/engine/network/) is used for the backend communication. Use the following command to create the network (the name provided is an example and the one used in the bash scripts. If you intend to use the scripts and a different network name, modify the scripts accordingly).
-```shell
+```sh
 docker network create -d none mls-network
 ```
 
@@ -46,7 +46,7 @@ docker network create -d none mls-network
 
 All the needed repositories are public and can easily be cloned. Note: the `mls_code_generator` repository depends on another two repositories that are cloned recursively. 
 
-```shell
+```sh
 git clone https://github.com/MLS-Toobox/mls_toolbox_client
 git clone https://github.com/MLS-Toobox/mls_toolbox_server
 git clone https://github.com/MLS-Toobox/mls_toolbox_code_assessment
