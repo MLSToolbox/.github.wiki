@@ -1,7 +1,7 @@
 ![mls toolbox logo](https://raw.githubusercontent.com/MLS-Toobox/mls_toolbox/main/media/horizontal.png)
 
 
-# The MLS Toolbox Wiki!
+# The MLS Toolbox Wiki
 
 Welcome to the MLS Toolbox Wiki!
 
