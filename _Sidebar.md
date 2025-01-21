@@ -1,4 +1,5 @@
 * [[Home]]
+* [[Architecture]]
 * [How to install](Installation)
 * [How to extend](Extension)
 * MLS Tools Wikis
