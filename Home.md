@@ -1,4 +1,6 @@
-![mls toolbox logo](https://raw.githubusercontent.com/MLS-Toobox/mls_toolbox/main/media/horizontal.png)
+<img src="[url-de-la-imagen](https://raw.githubusercontent.com/MLS-Toobox/mls_toolbox/main/media/horizontal.png)" alt="MLS Toolbox logo" width="300">
+
+![MLS Toolbox logo](https://raw.githubusercontent.com/MLS-Toobox/mls_toolbox/main/media/horizontal.png)
 
 # The MLS Toolbox Wiki
 
