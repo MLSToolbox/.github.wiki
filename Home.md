@@ -3,11 +3,9 @@
    <img src="https://raw.githubusercontent.com/MLS-Toobox/mls_toolbox/main/media/horizontal.png" alt="MLS Toolbox logo" width="50%">
 </p>
 
-# The MLS Toolbox Wiki
-
 Welcome to the MLS Toolbox Wiki!
 
-MLS stands for Machine Learning Software, as this set of tools is designed to aid data scientists in the realm of good software engineering practices when working with Machine Learning Pipelines.
+Machine Learning Systems (MLS) stands for Machine Learning Software, as this set of tools is designed to aid data scientists in the realm of good software engineering practices when working with Machine Learning Pipelines.
 
 ## Current tools
 - [MLS Code generator](https://github.com/MLS-Toolbox/mls_code_generator/wiki): Node-based graph editor for ML pipeline code generation
