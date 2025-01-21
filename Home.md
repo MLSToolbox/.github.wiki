@@ -1,6 +1,5 @@
 ![mls toolbox logo](https://raw.githubusercontent.com/MLS-Toobox/mls_toolbox/main/media/horizontal.png)
 
-
 # The MLS Toolbox Wiki
 
 Welcome to the MLS Toolbox Wiki!
@@ -8,11 +7,10 @@ Welcome to the MLS Toolbox Wiki!
 MLS stands for Machine Learning Software, as this set of tools is designed to aid data scientists in the realm of good software engineering practices when working with Machine Learning Pipelines.
 
 ## Current tools
-- Node-based graph editor for ML pipeline code generation
-- Code assessment for the quality of currently implemented pipelines
+- [MLS Code generator](https://github.com/MLS-Toolbox/mls_code_generator/wiki): Node-based graph editor for ML pipeline code generation
+- MLS Code assessment: Tool to assess quality of currently implemented pipelines
 
 ## Components
-
 The MLS Toolbox comprises a set of repositories that split the different components and functionalities of the Toolbox.
 - The [MLS Toolbox client](https://github.com/MLS-Toobox/mls_toolbox_client): An Angular-based web application which incorporates a graphic interface to interact with the MLS Toolbox capabilities.
 - The [MLS Toolbox server](https://github.com/MLS-Toobox/mls_toolbox_server): An Flask-based application that redirects the client requests to the different services that handle the MLS Toolbox capabilities.
