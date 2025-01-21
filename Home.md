@@ -42,6 +42,6 @@ Follow the [installation](https://github.com/MLS-Toobox/mls_toolbox/wiki/Install
 Once the MLS Toolbox is successfully deployed, the MLS Toolbox client serves as an interactive web application. The web application has a home page and an about page. On the home page, the different tools of the MLS Toolbox are shown and can be selected.
 
 <p align="center" width="100%">
-   <img src="https://raw.githubusercontent.com/MLS-Toobox/mls_toolbox/main/media/MLS_Toolbox_home.png" alt="MLS Toolbox home page" width="50%">
+   <img src="https://raw.githubusercontent.com/MLS-Toobox/mls_toolbox/main/media/MLS_Toolbox_home.png" alt="MLS Toolbox home page" width="75%">
 </p>
 
