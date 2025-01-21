@@ -35,7 +35,7 @@ graph LR;
     end
 ```
 
-# Adding new tools
+## Adding new tools
 The system decouples the backend and tools implementation using an intermediate server. The MLS Server redirects requests from the client to the desired tool. 
 
 With this design, each new functionality has to be wrapped around a web server, and its functionalities need to be exposed on the endpoints of the server.
