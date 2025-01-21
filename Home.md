@@ -43,4 +43,7 @@ After connecting everything, the front end can be expanded by creating new Angul
 The details about extending each tool is available in the corresponding documentation.
 
 # Quickstart
+
 Follow the [installation](https://github.com/MLS-Toobox/mls_toolbox/wiki/Installation) instructions in our wiki for start using the MLS Toolbox!
+
+Once the MLS Toolbox is successfully deployed, the MLS Toolbox client serves as an interactive web application. The web application has a home page and an about page. On the home page, the different tools of the MLS Toolbox are shown and can be selected.
