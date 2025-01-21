@@ -43,4 +43,4 @@ After connecting everything, the front end can be expanded by creating new Angul
 The details about extending each tool is available in the corresponding documentation.
 
 # Quickstart
-Follow the [installation](https://github.com/MLS-Toobox/mls_toolbox/wiki/1.-Installation) instructions in our wiki for start using the MLS Toolbox!
+Follow the [installation](https://github.com/MLS-Toobox/mls_toolbox/wiki/Installation) instructions in our wiki for start using the MLS Toolbox!
