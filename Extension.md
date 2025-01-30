@@ -1,7 +1,5 @@
-The system decouples the backend and tools implementation using an intermediate server. The MLS Server redirects requests from the client to the desired tool. 
+The MLSToolbox decouples the frontend (mls_toolbox_client) and the different tools provided by the backend using an intermediate server (mls_toolbox_server). The mls_toolbox_server redirects requests from the client to the desired tool. 
 
-With this design, each new functionality has to be wrapped around a web server, and its functionalities need to be exposed on the endpoints of the server.
+Each new tool to be added has to be wrapped around a web server, and its services need to be exposed on the endpoints of the server. The frontend can be expanded by creating new Angular components and services and modifying the mls_toolbox_client to provide the user interface of the new tool added. 
 
-After connecting everything, the front end can be expanded by creating new Angular components and services and modifying the MLS Toolbox Client. As the backend is independent from the front end, entire new implementations of the client can be done.
-
-The details about extending each tool is available in the corresponding documentation.
+Details about extending the tools currently provided by MLSToolbox are available in their own documentation.
