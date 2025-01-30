@@ -5,7 +5,7 @@
 
 Welcome to the MLSToolbox Wiki!
 
-Machine Learning Systems (MLS) stands for Machine learning-based systems. MLSToolbox is a set of tools aimed to support the development of MLS.
+MLSToolbox is a set of tools aimed to support the development of Machine Learning-based systems (MLS).
 
 # Current tools
 - [MLSToolbox Code Generator](https://github.com/MLS-Toolbox/mls_code_generator/wiki): A tool for mainly generating Python code for the ML pipelines represented in the provided editor.
