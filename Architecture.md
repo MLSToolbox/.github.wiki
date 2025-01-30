@@ -11,7 +11,7 @@ The MLSToolbox comprises a set of repositories that split the different componen
 
 ```mermaid
 ---
-title: MLS Toolbox architecture
+title: MLSToolbox architecture
 ---
 graph LR;
     mls_toolbox_client[MLS Toolbox Client] --o mls_toolbox_server[MLS Toolbox Server]
