@@ -1,4 +1,4 @@
-To deploy all the services, each one of the repositories already includes script files used for running everything on isolated docker containers. Follow [Docker installation instructions](https://docs.docker.com/engine/install/) depending on your operating system.
+To deploy MLSToolbox, each one of the repositories already includes script files used for running everything on isolated docker containers. Follow [Docker installation instructions](https://docs.docker.com/engine/install/) depending on your operating system.
 
 # Creating a docker network
 
