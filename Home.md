@@ -1,6 +1,6 @@
 [we need a html centered paragraph if the image needs to be shown centered]: #
 <p align="center" width="100%">
-   <img src="https://raw.githubusercontent.com/MLS-Toobox/mls_toolbox/main/media/horizontal.png" alt="MLS Toolbox logo" width="50%">
+   <img src="https://raw.githubusercontent.com/MLS-Toobox/mls_toolbox/main/media/MLSToolbox_Logo.png" alt="MLSToolbox Logo" width="50%">
 </p>
 
 Welcome to the MLSToolbox Wiki!
