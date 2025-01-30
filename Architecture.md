@@ -1,7 +1,7 @@
 MLSToolbox Code Generator is a web application with a modular, loosely coupled and extensible architecture to provide flexibility and ease of integration of new components
 
 <p align="center" width="100%">
-   <img src="https://raw.githubusercontent.com/MLS-Toobox/mls_toolbox/main/media/MLSToolbox_architecture.png" alt="MLS Toolbox architecture" width="75%">
+   <img src="https://raw.githubusercontent.com/MLS-Toobox/mls_toolbox/main/media/MLSToolbox_architecture.png" alt="MLS Toolbox architecture" width="50%">
 </p>
 
 # Components
