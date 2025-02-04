@@ -4,7 +4,7 @@ To deploy MLSToolbox, each one of the repositories already includes script files
 
 The different components are programmed without exposing any way to communicate with them from outside except for the server and the client. For this reason, a [`docker network`](https://docs.docker.com/engine/network/) is used for the backend communication. Use the following command to create the network (the name provided is an example and the one used in the bash scripts. If you intend to use the scripts and a different network name, modify the scripts accordingly).
 ```sh
-docker network create -d none mls-network
+docker network create mls-network
 ```
 
 # Cloning the repositories
