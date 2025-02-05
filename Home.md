@@ -2,7 +2,7 @@ Welcome to the MLSToolbox Wiki!
 
 [we need a html centered paragraph if the image needs to be shown centered]: #
 <p align="center" width="100%">
-   <img src="https://github.com/MLS-Toolbox/.github/blob/main/media/MSLToolbox_Logo.png" alt="MLSToolbox Logo" width="50%">
+   <img src="https://github.com/MLSToolbox/.github/blob/main/media/logos/MSLToolbox_Logo.png" alt="MLSToolbox Logo" width="50%">
 </p>
 MLSToolbox is a set of tools aimed to support the development of Machine Learning-based systems (MLS).
 
