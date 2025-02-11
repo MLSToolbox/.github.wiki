@@ -8,7 +8,7 @@ MLSToolbox is a set of tools aimed to support the development of Machine Learnin
 
 # Current tools
 - [MLSToolbox Code Generator](https://github.com/MLS-Toolbox/mls_code_generator/wiki): A tool for mainly generating Python code for the ML pipelines represented in the provided editor.
-- [MLSToolbox Code Assessment](https://github.com/MLS-Toolbox/mls_code_assessment/wiki): A tool for assessing the quality of Python ML pipelines manually implemented
+- [MLSToolbox Code Assessment](https://github.com/MLS-Toolbox/mls_code_assessment/wiki): A tool for assessing the quality of Python ML pipelines manually implemented.
 
 # Quickstart
 
