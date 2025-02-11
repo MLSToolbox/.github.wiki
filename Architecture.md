@@ -1,4 +1,4 @@
-MLSToolbox is a web application with a modular, loosely coupled and extensible architecture to provide flexibility and ease of integration of new tools.
+MLSToolbox is a web application with a modular, loosely coupled and extensible architecture to provide flexibility and ease of integration of new tools. Currently, MLSToolbox provide two tools: MLSToolbox Code Generator and MLSToolbox Code Assessment.
 
 
 <p align="center" width="100%">
