@@ -1,4 +1,4 @@
-MLSToolbox Code Generator is a web application with a modular, loosely coupled and extensible architecture to provide flexibility and ease of integration of new components.
+MLSToolbox is a web application with a modular, loosely coupled and extensible architecture to provide flexibility and ease of integration of new tools.
 
 
 <p align="center" width="100%">
