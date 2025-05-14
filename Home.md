@@ -20,3 +20,7 @@ Once the MLSToolbox is successfully deployed, the MLSToolbox client serves as an
    <img src="https://raw.githubusercontent.com/MLS-Toobox/mls_toolbox/main/media/MLSToolbox_home.png" alt="MLS Toolbox home page" width="75%">
 </p>
 
+# Demos
+This video shows how to use the **MLSToolbox Pipeline Code generator** to define a pipeline and generate the code to generate the model. More details about the example used in this video are available at [mls_code_generator Wiki](https://github.com/MLSToolbox/mls_code_generator/wiki/Diabetes-prediction).
+
+https://github.com/user-attachments/assets/5c783523-529b-4cee-a7e6-7fc400e53633
